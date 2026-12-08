@@ -12,39 +12,51 @@ The following images demonstrate object recognition using uploaded images.
 
 ### Bottle and Cell Phone Detection
 
-Demonstrates the detection of everyday objects, including a bottle and a cell phone, with their corresponding bounding boxes and confidence scores.
+**File:** `detected_image.webp`
 
-![Bottle and Cell Phone Detection](detected_image.webp)
+**Path:** `output/detected_image.webp`
+
+Demonstrates the detection of everyday objects, including a bottle and a cell phone, with their corresponding bounding boxes and confidence scores.
 
 ### Multiple Dog Detection
 
-Demonstrates the identification of multiple dogs in a single image. Each detected object is highlighted with a bounding box and its predicted class label.
+**File:** `detected_dogs.webp`
 
-![Multiple Dog Detection](detected_dogs.webp)
+**Path:** `output/detected_dogs.webp`
+
+Demonstrates the identification of multiple dogs in a single image. Each detected object is highlighted with a bounding box and its predicted class label.
 
 ### Cat Detection
 
-Shows the detection of a cat using the YOLO model, with a bounding box and confidence score displayed around the detected object.
+**File:** `detected_cat.webp`
 
-![Cat Detection](detected_cat.webp)
+**Path:** `output/detected_cat.webp`
+
+Shows the detection of a cat using the YOLO model, with a bounding box and confidence score displayed around the detected object.
 
 ## 2. Live Detection Output
 
-This output demonstrates object detection using a live camera feed. The model identifies objects from camera input and displays detection annotations in real time.
+**File:** `detected_live.webp`
 
-![Live Detection Output](detected_live.webp)
+**Path:** `output/detected_live.webp`
+
+This output demonstrates object detection using a live camera feed. The model identifies objects from camera input and displays detection annotations in real time.
 
 ## 3. Video Detection Output
 
-This video demonstrates object detection across multiple video frames. The application processes the video using OpenCV and YOLO, displaying detected objects with bounding boxes, labels, and confidence scores.
+**File:** `detected_video.mp4`
 
-[View Processed Detection Video](detected_video.mp4)
+**Path:** `output/detected_video.mp4`
+
+This video demonstrates object detection across multiple video frames. The application processes the video using OpenCV and YOLO, displaying detected objects with bounding boxes, labels, and confidence scores.
 
 ## 4. Detection History
 
-This CSV file contains records of detection activities performed by the application. It maintains information about detection sources and identified objects, providing a record of previous detection operations.
+**File:** `detection_history.csv`
 
-[View Detection History](detection_history.csv)
+**Path:** `output/detection_history.csv`
+
+This CSV file contains records of detection activities performed by the application. It maintains information about detection sources and identified objects, providing a record of previous detection operations.
 
 ---
 
