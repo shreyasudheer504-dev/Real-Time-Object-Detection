@@ -2,7 +2,7 @@
 
 ## 1. Main Dashboard – Application Overview
 
-![Dashboard Overview](screenshots/p1.webp)
+![Dashboard Overview](screenshots/p1.jpeg)
 
 The Main Dashboard is the landing interface of the Real-Time Object Detection application. It introduces the computer vision platform and provides an overview of its capabilities.
 
@@ -20,13 +20,13 @@ The navigation menu provides access to five major sections: Dashboard, Image Det
 ### Purpose:
 To provide a centralized starting point for users to explore the Real-Time Object Detection application.
 
-**Screenshot Path:** `screenshots/p1.webp`
+**Screenshot Path:** `screenshots/p1.jpeg`
 
 ---
 
 ## 2. Dashboard – Performance Overview and Technology Stack
 
-![Dashboard Performance Overview](screenshots/p2.webp)
+![Dashboard Performance Overview](screenshots/p2.jpeg)
 
 This screenshot displays the performance overview and detection workspace section of the Dashboard.
 
@@ -52,13 +52,13 @@ The Technology Stack section highlights the technologies used to develop the app
 ### Purpose:
 To provide users with a quick overview of detection activity, available workflows, and the technologies powering the application.
 
-**Screenshot Path:** `screenshots/p2.webp`
+**Screenshot Path:** `screenshots/p2.jpeg`
 
 ---
 
 ## 3. Image Detection – Image Upload Interface
 
-![Image Detection Interface](screenshots/p3.webp)
+![Image Detection Interface](screenshots/p3.jpeg)
 
 The Image Detection module allows users to upload images and perform object detection using the YOLO11 Nano model.
 
@@ -76,13 +76,13 @@ The module also provides a confidence threshold control, allowing users to speci
 ### Purpose:
 To provide an interface for uploading images and configuring object detection before analyzing the visual content.
 
-**Screenshot Path:** `screenshots/p3.webp`
+**Screenshot Path:** `screenshots/p3.jpeg`
 
 ---
 
 ## 4. Image Detection – Detection Results
 
-![Image Detection Results](screenshots/p4.webp)
+![Image Detection Results](screenshots/p4.jpeg)
 
 This screenshot demonstrates the output generated after processing an uploaded image through the YOLO object detection model.
 
@@ -103,13 +103,13 @@ The application also provides an option to download the annotated detection imag
 ### Purpose:
 To present the results of image-based object detection in a visual and understandable format.
 
-**Screenshot Path:** `screenshots/p4.webp`
+**Screenshot Path:** `screenshots/p4.jpeg`
 
 ---
 
 ## 5. Video Detection – Video Upload Interface
 
-![Video Detection Interface](screenshots/p5.webp)
+![Video Detection Interface](screenshots/p5.jpeg)
 
 The Video Detection module allows users to upload video files for object detection using the YOLO model.
 
@@ -129,13 +129,13 @@ The application uses OpenCV to read and process the video frames, while YOLO ide
 ### Purpose:
 To provide an interface for submitting video files and configuring the object detection process.
 
-**Screenshot Path:** `screenshots/p5.webp`
+**Screenshot Path:** `screenshots/p5.jpeg`
 
 ---
 
 ## 6. Video Detection – Processing Results
 
-![Video Detection Results](screenshots/p6.webp)
+![Video Detection Results](screenshots/p6.jpeg)
 
 This screenshot demonstrates the results generated after successfully processing an uploaded video.
 
@@ -156,13 +156,13 @@ Detected objects are highlighted with bounding boxes, class labels, and confiden
 ### Purpose:
 To demonstrate the application's ability to perform object detection across video frames and generate annotated video results.
 
-**Screenshot Path:** `screenshots/p6.webp`
+**Screenshot Path:** `screenshots/p6.jpeg`
 
 ---
 
 ## 7. Live Detection – Camera Interface
 
-![Live Detection Interface](screenshots/p7.webp)
+![Live Detection Interface](screenshots/p7.jpeg)
 
 The Live Detection module provides an interface for performing object detection using a live camera feed.
 
@@ -182,13 +182,13 @@ The live camera stream is used as the input source for real-time object detectio
 ### Purpose:
 To provide a camera-based interface for monitoring visual input and performing object detection in real time.
 
-**Screenshot Path:** `screenshots/p7.webp`
+**Screenshot Path:** `screenshots/p7.jpeg`
 
 ---
 
 ## 8. Live Detection – Active Monitoring and History Saving
 
-![Live Detection Session](screenshots/p8.webp)
+![Live Detection Session](screenshots/p8.jpeg)
 
 This screenshot demonstrates an active live detection session.
 
@@ -209,13 +209,13 @@ This feature connects real-time object detection with the application's history 
 ### Purpose:
 To demonstrate active camera monitoring and the ability to preserve live detection information for future reference.
 
-**Screenshot Path:** `screenshots/p8.webp`
+**Screenshot Path:** `screenshots/p8.jpeg`
 
 ---
 
 ## 9. Detection History – History Interface
 
-![Detection History Interface](screenshots/p9.webp)
+![Detection History Interface](screenshots/p9.jpeg)
 
 The Detection History module provides an overview of previously recorded object detection activities.
 
@@ -240,13 +240,13 @@ The records allow users to review previous detection sessions and understand whi
 ### Purpose:
 To provide a centralized interface for reviewing and managing previously recorded object detection activities.
 
-**Screenshot Path:** `screenshots/p9.webp`
+**Screenshot Path:** `screenshots/p9.jpeg`
 
 ---
 
 ## 10. Detection History – Records and CSV Download
 
-![Detection History Records](screenshots/p10.webp)
+![Detection History Records](screenshots/p10.jpeg)
 
 This screenshot provides a closer view of the Detection History table and its recorded entries.
 
@@ -267,7 +267,7 @@ The history is maintained in CSV format, making it convenient to store, access, 
 ### Purpose:
 To maintain a downloadable record of object detection activities and provide users with a convenient way to review previous results.
 
-**Screenshot Path:** `screenshots/p10.webp`
+**Screenshot Path:** `screenshots/p10.jpeg`
 
 ---
 
