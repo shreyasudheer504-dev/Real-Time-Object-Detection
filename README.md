@@ -618,14 +618,11 @@ The project source code and documentation are available in this GitHub repositor
 
 **Shreya Sudheer U**
 
-GitHub Profile:  
-https://github.com/shreyasudheer504-dev
+GitHub Profile: https://github.com/shreyasudheer504-dev
 
-Project Repository:  
-https://github.com/shreyasudheer504-dev/Real-Time-Object-Detection
+Project Repository: https://github.com/shreyasudheer504-dev/Real-Time-Object-Detection
 
-LinkedIn Profile: 
-https://www.linkedin.com/in/shreya-sudheer-7641b9345/
+LinkedIn Profile: https://www.linkedin.com/in/shreya-sudheer-7641b9345/
 
 
 ---
