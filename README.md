@@ -624,6 +624,10 @@ https://github.com/shreyasudheer504-dev
 Project Repository:  
 https://github.com/shreyasudheer504-dev/Real-Time-Object-Detection
 
+LinkedIn Profile: 
+https://www.linkedin.com/in/shreya-sudheer-7641b9345/
+
+
 ---
 
 ## Acknowledgements
